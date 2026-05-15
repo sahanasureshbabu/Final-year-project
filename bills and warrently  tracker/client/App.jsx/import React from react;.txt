@@ -1,0 +1,21 @@
+import React from "react";
+
+export default function App() {
+  return (
+    <div className="min-h-screen bg-gray-100 flex items-center justify-center">
+
+      <div className="bg-white p-10 rounded-2xl shadow-xl text-center">
+
+        <h1 className="text-4xl font-bold text-blue-600 mb-4">
+          Smart Bills Tracker
+        </h1>
+
+        <p className="text-gray-600">
+          Full Stack Final Year Project
+        </p>
+
+      </div>
+
+    </div>
+  );
+}
